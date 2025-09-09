@@ -1,0 +1,66 @@
+2568.07.28 11:36:59 INFO  tracing is disabled for protocol LSP, to enable tracing of incoming and outgoing JSON messages create an empty file at c:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\ServerSide\.metals\lsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\lsp.trace.json
+2568.07.28 11:37:03 INFO  logging to files C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\ServerSide\.metals\metals.log
+2568.07.28 11:37:03 INFO  Started: Metals version 1.6.0 in folders 'C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\ServerSide' for client Visual Studio Code 1.102.2.
+2568.07.28 11:37:06 INFO  no build target found for C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2568.07.28 11:37:09 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, setup-ide, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\ServerSide)
+2568.07.28 11:37:09 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, bsp, --workspace, C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087, --semantic-db-source-root, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala)
+2568.07.28 11:37:09 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\.metals\bsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2568.07.28 11:37:09 INFO  Scala CLI: [error]  C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\ServerSide: input file not found
+2568.07.28 11:37:09 INFO  Scala CLI: Try viewing the relevant help to see the list of available sub-commands and options.
+2568.07.28 11:37:09 INFO  Scala CLI:   C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\.scala-cli.aux.exe setup-ide --help
+2568.07.28 11:37:10 WARN  no build tool detected in workspace 'C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\ServerSide'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2568.07.28 11:37:10 WARN  Build server is not auto-connectable.
+2568.07.28 11:37:12 INFO  Scala CLI: Checking https://github.com/coursier/jvm-index/raw/master/index.json
+2568.07.28 11:37:12 INFO  Scala CLI: Checked https://github.com/coursier/jvm-index/raw/master/index.json
+2568.07.28 11:37:12 INFO  Scala CLI: Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+2568.07.28 11:37:14 INFO  Scala CLI: Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+2568.07.28 11:37:20 INFO  Scala CLI: Starting compilation server
+2568.07.28 11:37:38 INFO  Scala CLI: Error: java.nio.file.NoSuchFileException: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 11:37:38 INFO  Scala CLI: For more details, please see 'C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087\.scala-build\stacktraces\1753677458-4457866463665931777.log'
+2568.07.28 11:38:09 ERROR Timeout waiting for 'build/initialize' response
+2568.07.28 11:38:09 WARN  Retrying connection to the build server Scala CLI
+2568.07.28 11:38:09 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, bsp, --workspace, C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087, --semantic-db-source-root, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala)
+2568.07.28 11:38:09 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\.metals\bsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2568.07.28 11:38:12 INFO  Scala CLI: Error: java.nio.file.NoSuchFileException: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 11:38:12 INFO  Scala CLI: For more details, please see 'C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087\.scala-build\stacktraces\1753677492-11971802170612992433.log'
+2568.07.28 11:39:09 ERROR Timeout waiting for 'build/initialize' response
+2568.07.28 11:39:09 WARN  Retrying connection to the build server Scala CLI
+2568.07.28 11:39:09 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, bsp, --workspace, C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087, --semantic-db-source-root, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala)
+2568.07.28 11:39:10 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\.metals\bsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2568.07.28 11:39:11 INFO  Scala CLI: Error: java.nio.file.NoSuchFileException: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 11:39:11 INFO  Scala CLI: For more details, please see 'C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087\.scala-build\stacktraces\1753677551-14238402199149407137.log'
+2568.07.28 11:40:10 ERROR Timeout waiting for 'build/initialize' response
+2568.07.28 11:40:10 WARN  Retrying connection to the build server Scala CLI
+2568.07.28 11:40:10 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, bsp, --workspace, C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087, --semantic-db-source-root, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala)
+2568.07.28 11:40:10 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\.metals\bsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2568.07.28 11:40:12 INFO  Scala CLI: Error: java.nio.file.NoSuchFileException: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 11:40:12 INFO  Scala CLI: For more details, please see 'C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087\.scala-build\stacktraces\1753677611-12576968051699287786.log'
+2568.07.28 11:41:10 ERROR Timeout waiting for 'build/initialize' response
+2568.07.28 11:41:10 WARN  Retrying connection to the build server Scala CLI
+2568.07.28 11:41:10 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, bsp, --workspace, C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087, --semantic-db-source-root, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala)
+2568.07.28 11:41:10 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\.metals\bsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2568.07.28 11:41:12 INFO  Scala CLI: Error: java.nio.file.NoSuchFileException: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 11:41:12 INFO  Scala CLI: For more details, please see 'C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087\.scala-build\stacktraces\1753677672-16964076525277669752.log'
+2568.07.28 11:42:10 ERROR Timeout waiting for 'build/initialize' response
+2568.07.28 11:42:10 WARN  Retrying connection to the build server Scala CLI
+2568.07.28 11:42:10 INFO  Running List(C:\Users\klin kerdyoo\AppData\Local\Coursier\data\bin\scala-cli.BAT, bsp, --workspace, C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087, --semantic-db-source-root, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala, C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala)
+2568.07.28 11:42:10 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\.metals\bsp.trace.json or C:\Users\klin kerdyoo\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2568.07.28 11:42:12 INFO  Scala CLI: Error: java.nio.file.NoSuchFileException: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 11:42:12 INFO  Scala CLI: For more details, please see 'C:\Users\KLINKE~1\AppData\Local\Temp\metals-scala-cli4399361340313079087\.scala-build\stacktraces\1753677732-8278580055986610661.log'
+2568.07.28 11:43:10 ERROR Timeout waiting for 'build/initialize' response
+2568.07.28 11:43:10 ERROR Error starting Scala CLI
+java.util.concurrent.TimeoutException
+	at java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at scala.meta.internal.metals.BuildServerConnection$.initialize(BuildServerConnection.scala:763)
+	at scala.meta.internal.metals.BuildServerConnection$.$anonfun$fromSockets$1(BuildServerConnection.scala:634)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+
+2568.07.28 11:43:10 WARN  no build target for: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 23:33:48 INFO  no build target found for C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2568.07.28 23:33:48 WARN  no build target for: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 23:33:49 WARN  no build target for: C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala
+2568.07.28 23:33:59 INFO  no build target found for C:\Users\klin kerdyoo\OneDrive\à´Ê¡ì·çÍ»\function\week4\one\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
